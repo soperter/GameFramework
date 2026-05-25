@@ -1,7 +1,7 @@
 <Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
-	<TargetFramework>net10.0</TargetFramework>
+	<TargetFramework>net8.0</TargetFramework>
 	<LangVersion>preview</LangVersion>
 	<Nullable>enable</Nullable>
 	<ImplicitUsings>enable</ImplicitUsings>
@@ -10,7 +10,7 @@
   </PropertyGroup>
 
   <ItemGroup>
-	<!-- 包含此文件夹下的所有 C# 文件 -->
+	<!-- 包含此文件夹下的所�?C# 文件 -->
 	<Compile Include="**\*.cs" />
   </ItemGroup>
 
